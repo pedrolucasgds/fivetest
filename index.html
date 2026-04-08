@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIVE FOR ALL | Academia em Pirapora - MG</title>
+  
+  <!-- Substitua o href pelo caminho do seu ícone -->
+  <link rel="icon" type="image/svg+xml" href="icon.png" />
+  
+  <meta
+    name="description"
+    content="FIVE FOR ALL - Academia em Pirapora, Minas Gerais. Estrutura moderna, aparelhos novos e equipe pronta para te atender das 05h às 22h."
+  />
+  <meta name="theme-color" content="#0f0f11" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="FIVE FOR ALL">
+        <img src="logo-fiveforall.png" alt="FIVE FOR ALL" class="brand-logo" />
+        <span class="brand-text">
+          <strong>FIVE FOR ALL</strong>
+          <small>Academia em Pirapora, MG</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-controls="navMenu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#home">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#estrutura">Estrutura</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato" class="nav-cta">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="chip">4,6 ★ · 30 avaliações</span>
+          <h1>Academia completa para quem busca saúde, evolução e constância.</h1>
+          <p>
+            A FIVE FOR ALL oferece um ambiente estruturado em Pirapora para musculação
+            e atividade física, com foco em atendimento de qualidade, aparelhos novos
+            e uma experiência saudável para seus alunos.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5538992555555" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a
+              class="btn btn-secondary"
+              href="https://www.google.com/maps/search/?api=1&query=FIVE+FOR+ALL+Av.+Jefferson+Gitirana+790+Pirapora+MG"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver rotas
+            </a>
+            <button class="btn btn-ghost" id="shareButton" type="button">
+              Compartilhar
+            </button>
+          </div>
+
+          <div class="hero-points">
+            <span>Profissionais capacitados</span>
+            <span>Aparelhos novos</span>
+            <span>Atendimento com excelência</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal">
+          <div class="rating-box">
+            <p class="overline">Visão geral</p>
+            <div class="rating-row">
+              <strong>4,6</strong>
+              <div>
+                <span class="stars">★★★★★</span>
+                <small>Baseado em 30 comentários</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-grid">
+            <article class="quick-card">
+              <span>Status</span>
+              <strong>Aberto</strong>
+              <small>Fecha às 22:00 (Seg-Sex)</small>
+            </article>
+
+            <article class="quick-card">
+              <span>Horário de pico</span>
+              <strong>11:00</strong>
+              <small>Normalmente não muito movimentado</small>
+            </article>
+
+            <article class="quick-card">
+              <span>Permanência média</span>
+              <strong>1 a 1,5h</strong>
+              <small>Tempo que as pessoas costumam ficar</small>
+            </article>
+
+            <article class="quick-card">
+              <span>Área atendida</span>
+              <strong>Pirapora</strong>
+              <small>Atendimento local</small>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Sobre a academia</span>
+          <h2>Treinamento com estrutura, disciplina e propósito.</h2>
+          <p>
+            “A nossa missão é proporcionar aos nossos clientes a experiência de um
+            estilo de vida saudável, através da musculação e da atividade física.”
+          </p>
+        </div>
+
+        <!-- GALERIA COM ANIMAÇÃO -->
+          <div class="gym-gallery reveal">
+            <div class="gallery-card">
+              <div class="gallery-overlay">
+                <span class="gallery-emoji">🏋️</span>
+                <h3>Musculação</h3>
+                <p>Equipamentos modernos e variados</p>
+              </div>
+            </div>
+              <div div class="gallery-card">
+                <div class="gallery-overlay">
+                <span class="gallery-emoji">🔄</span>
+                <h3>Cardio</h3>
+                <p>Esteiras, bicicletas e muito mais</p>
+              </div>
+            </div>
+          </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <h3>Estrutura moderna</h3>
+            <p>
+              Ambiente preparado para treinos de musculação, com organização
+              visual, boa apresentação e foco em uma experiência mais completa.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <h3>Equipe qualificada</h3>
+            <p>
+              Os comentários dos alunos destacam profissionais capacitados e um
+              atendimento de alto nível, com excelente recepção no dia a dia.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <h3>Localização estratégica</h3>
+            <p>
+              Fácil acesso em Nova Pirapora, ideal para quem quer encaixar os
+              treinos na rotina com mais praticidade.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="estrutura">
+      <div class="container info-grid">
+        <div class="info-panel reveal">
+          <span class="section-tag">Informações</span>
+          <h2>Detalhes que ajudam o aluno a decidir mais rápido.</h2>
+
+          <div class="details-list">
+            <div class="detail-item">
+              <span>Endereço</span>
+              <p>Av. Jefferson Gitirana, 790 - Nova Pirapora, Pirapora - MG, 39270-000</p>
+            </div>
+
+            <div class="detail-item">
+              <span>WhatsApp</span>
+              <p><a href="https://wa.me/5538992555555" target="_blank" rel="noopener noreferrer">(38) 99255-5555</a></p>
+            </div>
+
+            <!-- HORÁRIOS ATUALIZADOS -->
+            <div class="detail-item">
+              <span>Horário de funcionamento</span>
+              <div class="hours-list">
+                <p><strong>Segunda a Sexta:</strong> 05:00 - 22:00</p>
+                <p><strong>Sábado:</strong> 09:00 - 13:00 | 17:00 - 20:00</p>
+                <p><strong>Domingo:</strong> Fechado</p>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <span>Áreas atendidas</span>
+              <p>Pirapora</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-panel highlight-panel reveal">
+          <span class="section-tag">Experiência do aluno</span>
+          <h3>Resumo prático</h3>
+
+          <ul class="clean-list">
+            <li>Nota média de 4,6 em 30 avaliações</li>
+            <li>Destaque para aparelhos novos e ambiente bem estruturado</li>
+            <li>Reconhecimento pelo atendimento com excelência</li>
+            <li>Tempo médio de permanência entre 1 e 1,5 hora</li>
+            <li>Horário de pico em 11:00, normalmente sem alta lotação</li>
+          </ul>
+
+          <div class="panel-actions">
+            <a class="btn btn-primary" href="https://wa.me/5538992555555" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+            <a
+              class="btn btn-outline"
+              href="https://www.google.com/maps/search/?api=1&query=FIVE+FOR+ALL+Av.+Jefferson+Gitirana+790+Pirapora+MG"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Abrir no mapa
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="avaliacoes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Avaliações</span>
+          <h2>O que as pessoas dizem sobre a FIVE FOR ALL</h2>
+          <p>Percepções reais de quem já treinou no espaço.</p>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="review-summary reveal">
+            <strong>4,6</strong>
+            <span class="stars big-stars">★★★★★</span>
+            <p>30 comentários publicados.</p>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card reveal">
+              <blockquote>
+                “Profissionais capacitados, aparelhos novos, atendimento com excelência!”
+              </blockquote>
+              <cite>Wanda Alves Pereira</cite>
+            </article>
+
+            <article class="review-card reveal">
+              <blockquote>
+                “Academia bem estruturada, porém com péssimo modelo de acompanhamento.”
+              </blockquote>
+              <cite>Nayara Santana</cite>
+            </article>
+
+            <article class="review-card reveal">
+              <blockquote>
+                “Uma das melhores academias da cidade.”
+              </blockquote>
+              <cite>Jackson Chaves</cite>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-panel reveal">
+          <span class="section-tag">Contato</span>
+          <h2>Visite a academia e comece seu próximo treino.</h2>
+          <p>
+            Entre em contato, veja a rota e facilite o primeiro atendimento com uma
+            apresentação clara e profissional.
+          </p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="https://wa.me/5538992555555" target="_blank" rel="noopener noreferrer">
+              <div>
+                <strong>WhatsApp</strong>
+                <span>(38) 99255-5555</span>
+              </div>
+               <span class="contact-arrow">→</span>
+            </a>
+
+            <a
+              class="contact-card"
+              href="https://www.google.com/maps/search/?api=1&query=FIVE+FOR+ALL+Av.+Jefferson+Gitirana+790+Pirapora+MG"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div>
+                <strong>Endereço</strong>
+                <span>Av. Jefferson Gitirana, 790</span>
+              </div>
+              <span class="contact-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-panel map-panel reveal">
+          <div class="map-placeholder">
+            <span class="map-badge">Localização</span>
+            <h3>FIVE FOR ALL</h3>
+            <p>Academia em Pirapora, Minas Gerais.</p>
+
+            <address>
+              Av. Jefferson Gitirana, 790<br />
+              Nova Pirapora, Pirapora - MG<br />
+              39270-000
+            </address>
+
+            <div class="map-actions">
+              <a
+                class="btn btn-primary"
+                href="https://www.google.com/maps/search/?api=1&query=FIVE+FOR+ALL+Av.+Jefferson+Gitirana+790+Pirapora+MG"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Traçar rota
+              </a>
+              <button class="btn btn-secondary" type="button" id="copyAddressButton">
+                Copiar endereço
+              </button>
+            </div>
+
+            <div class="route-box">
+              <div>
+                <small>Funcionamento atual</small>
+                <strong>Aberto · Fecha às 22:00</strong>
+              </div>
+              <span>Pirapora - MG</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© <span id="currentYear"></span> FIVE FOR ALL. Todos os direitos reservados.</p>
+      <p>Pirapora - Minas Gerais</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
